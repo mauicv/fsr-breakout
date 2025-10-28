@@ -1,0 +1,24 @@
+# KiCad 6/7/8
+*.kicad_prl
+*_autosave*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*-backups/
+~*.lck
+fp-info-cache
+\#auto_saved_files\#
+
+# Outputs you can regenerate
+*.net
+*.xml
+*.csv
+*.drl
+*.rpt
+*.pos
+fabrication/
+plots/
+gerbers/
+
+
+.DS_Store
